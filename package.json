@@ -1,0 +1,23 @@
+{
+  "name": "ttf2svg",
+  "version": "0.1.0",
+  "description": "A tool for converting text into SVG glyphs",
+  "homepage": "https://github.com/anteloc/ttf2svg#readme",
+  "bugs": {
+    "url": "https://github.com/anteloc/ttf2svg/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anteloc/ttf2svg.git"
+  },
+  "license": "MIT",
+  "author": "anteloc",
+  "type": "commonjs",
+  "main": "ttf2svg.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}
